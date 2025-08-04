@@ -1,0 +1,1 @@
+Implement the UI like figma mock up here in pixel perfect manner in index.html
